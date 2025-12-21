@@ -1,7 +1,10 @@
 # Lab 2 – Khai phá luật kết hợp với Apriori & FP-Growth  
 **Môn học:** Khai Phá Dữ Liệu 
+
 **Sinh viên thực hiện:** Nguyễn Văn Huy
+
 **Thuật toán chính:** FP-Growth  
+
 **Trọng tâm:** Post-processing, so sánh thuật toán và insight kinh doanh
 
 ---
